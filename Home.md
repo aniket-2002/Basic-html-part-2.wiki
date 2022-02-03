@@ -1,0 +1,2 @@
+Exp. 1: Design the following table using colspan and rowspan.
+Exp2: Design the user registration form in HTML whcih include user id and password and having personal details ,education details and work experience.
